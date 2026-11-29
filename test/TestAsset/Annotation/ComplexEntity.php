@@ -64,7 +64,7 @@ final class ComplexEntity
      * @Annotation\Validator("LaminasTest\Form\TestAsset\Annotation\UrlValidator")
      */
     #[Annotation\Name("user_image")]
-    #[Annotation\AllowEmpty()]
+    #[Annotation\AllowEmpty]
     #[Annotation\Required(false)]
     #[Annotation\Attributes(["type" => "text", "label" => "Provide a URL for your avatar (optional):"])]
     #[Annotation\Validator(UrlValidator::class)]
