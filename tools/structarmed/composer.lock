@@ -79,16 +79,16 @@
         },
         {
             "name": "boundwize/structarmed",
-            "version": "0.22.17",
+            "version": "0.22.20",
             "source": {
                 "type": "git",
                 "url": "https://github.com/boundwize/structarmed.git",
-                "reference": "a04e7b34929a1871f3e5309a066e1dc693ef31a9"
+                "reference": "3e662924df29768ca624f9aac1cb3128bd643cf8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/boundwize/structarmed/zipball/a04e7b34929a1871f3e5309a066e1dc693ef31a9",
-                "reference": "a04e7b34929a1871f3e5309a066e1dc693ef31a9",
+                "url": "https://api.github.com/repos/boundwize/structarmed/zipball/3e662924df29768ca624f9aac1cb3128bd643cf8",
+                "reference": "3e662924df29768ca624f9aac1cb3128bd643cf8",
                 "shasum": ""
             },
             "require": {
@@ -145,7 +145,7 @@
             ],
             "support": {
                 "issues": "https://github.com/boundwize/structarmed/issues",
-                "source": "https://github.com/boundwize/structarmed/tree/0.22.17"
+                "source": "https://github.com/boundwize/structarmed/tree/0.22.20"
             },
             "funding": [
                 {
@@ -153,8 +153,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-29T11:12:57+00:00",
-            "published-time": "2026-11-29T11:13:26+00:00"
+            "time": "2026-11-30T01:31:51+00:00",
+            "published-time": "2026-11-30T01:32:19+00:00"
         },
         {
             "name": "fidry/cpu-core-counter",
@@ -221,16 +221,16 @@
         },
         {
             "name": "nikic/php-parser",
-            "version": "v5.9.0",
+            "version": "v5.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nikic/PHP-Parser.git",
-                "reference": "9e33da9553fe7786f0962b35f4e4ecf01be89def"
+                "reference": "95d3450d7b8421795182fb4e310aa3c949423fa7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/9e33da9553fe7786f0962b35f4e4ecf01be89def",
-                "reference": "9e33da9553fe7786f0962b35f4e4ecf01be89def",
+                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/95d3450d7b8421795182fb4e310aa3c949423fa7",
+                "reference": "95d3450d7b8421795182fb4e310aa3c949423fa7",
                 "shasum": ""
             },
             "require": {
@@ -272,10 +272,10 @@
             ],
             "support": {
                 "issues": "https://github.com/nikic/PHP-Parser/issues",
-                "source": "https://github.com/nikic/PHP-Parser/tree/v5.9.0"
+                "source": "https://github.com/nikic/PHP-Parser/tree/v5.10.0"
             },
-            "time": "2026-09-13T18:51:52+00:00",
-            "published-time": "2026-09-13T18:53:16+00:00"
+            "time": "2026-11-28T17:47:43+00:00",
+            "published-time": "2026-11-28T17:48:41+00:00"
         }
     ],
     "aliases": [],
