@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "19b8f4c0fdb644f9ef0c275bb121d416",
+    "content-hash": "590ac30463d28fc81363dc473387cab4",
     "packages": [],
     "packages-dev": [
         {
@@ -79,16 +79,16 @@
         },
         {
             "name": "boundwize/structarmed",
-            "version": "0.23.3",
+            "version": "0.24.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/boundwize/structarmed.git",
-                "reference": "b158328d78baf77071a1c6b3fcca058fdea4983d"
+                "reference": "fee44d169e878988a9224bd806e18b81e9c15412"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/boundwize/structarmed/zipball/b158328d78baf77071a1c6b3fcca058fdea4983d",
-                "reference": "b158328d78baf77071a1c6b3fcca058fdea4983d",
+                "url": "https://api.github.com/repos/boundwize/structarmed/zipball/fee44d169e878988a9224bd806e18b81e9c15412",
+                "reference": "fee44d169e878988a9224bd806e18b81e9c15412",
                 "shasum": ""
             },
             "require": {
@@ -152,16 +152,20 @@
             ],
             "support": {
                 "issues": "https://github.com/boundwize/structarmed/issues",
-                "source": "https://github.com/boundwize/structarmed/tree/0.23.3"
+                "source": "https://github.com/boundwize/structarmed/tree/0.24.0"
             },
             "funding": [
                 {
                     "url": "https://github.com/samsonasik",
                     "type": "github"
+                },
+                {
+                    "url": "https://www.patreon.com/samsonasik",
+                    "type": "patreon"
                 }
             ],
-            "time": "2026-12-12T09:13:33+00:00",
-            "published-time": "2026-12-12T09:13:55+00:00"
+            "time": "2026-12-19T04:41:12+00:00",
+            "published-time": "2026-12-19T04:41:40+00:00"
         },
         {
             "name": "fidry/cpu-core-counter",
